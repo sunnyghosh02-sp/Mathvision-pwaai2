@@ -1,0 +1,12 @@
+MATHVISION AI — FLAT GITHUB UPLOAD
+
+All files in this package are in one folder so they can be selected together in a mobile file picker.
+Upload every file to the ROOT of a new GitHub repository. Do not create folders.
+
+IMPORTANT:
+- This is still an INCOMPLETE Android starter, not a finished maths-solving app.
+- A flat repository cannot be built directly by standard Android Gradle tooling because Android expects files at specific paths.
+- The original project paths are encoded in filenames using double underscores (__).
+- A build script / cloud build configuration must reconstruct those paths before Gradle can build.
+- GitHub Actions workflows have a mandatory .github/workflows folder, so a completely folder-free repository cannot use GitHub Actions.
+- Uploading these files alone does not produce an APK.
